@@ -42,7 +42,7 @@ export const WEDDING = {
   // Files in the /public folder
   // First screen image (shown before the video plays). Tip: use the video's first frame.
   introImage: '/intro-poster.jpg',
-  introVideo: '/Couple_walking_along_wooden_pathway_547230dd.mp4',
+  introVideo: '/Bride_and_groom_walking_pathway_a52c7d4f.mp4',
   music: '/WhatsApp Video 2026-09-06 at 15 (mp3cut.net).mp3',
 
   // Google Apps Script web app URL that saves RSVPs and wishes
